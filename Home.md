@@ -101,6 +101,12 @@ Los roles, actividades y contribuciones de cada integrante están en [[17-Anexos
 
 https://youtu.be/ieqwXuYQhME
 
+## Actas de reunión
+
+Las actas de las reuniones del equipo (17, 24 y 28 de septiembre de 2026) están en el repositorio, en la carpeta `docs/`:
+
+- 📄 [Actas de reunión del Challenge #2 (PDF)](https://github.com/DrearSanti/IoT-Challenge-2/blob/main/docs/Actas_Reuniones_Challenge2.pdf)
+
 ## Nota
 
 Este challenge fue desarrollado para la asignatura Internet de las Cosas (2026-2) de la Facultad de Ingeniería de la Universidad de La Sabana, siguiendo el enunciado del Challenge #2.

@@ -90,6 +90,12 @@ Enlace: https://github.com/DrearSanti/IoT-Challenge-2/tree/main/firmware/Monitor
 
 https://youtu.be/ieqwXuYQhME
 
+## 4.1 Actas de reunión
+
+Las actas de las reuniones del equipo (17, 24 y 28 de septiembre de 2026) están en el repositorio, en la carpeta `docs/`:
+
+- 📄 [Actas de reunión del Challenge #2 (PDF)](https://github.com/DrearSanti/IoT-Challenge-2/blob/main/docs/Actas_Reuniones_Challenge2.pdf)
+
 ## 5. Material complementario
 
 - Wiki del Challenge #1: https://github.com/DrearSanti/IoT-Challenge-1/wiki
