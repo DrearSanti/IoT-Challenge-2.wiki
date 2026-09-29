@@ -18,8 +18,6 @@ Esta página documenta la selección de componentes, el esquemático de intercon
 | 2 pulsadores | Navegación del menú y configuración | Digital con pull-up interno |
 | Resistencias de 220 Ω | Limitación de corriente de los LEDs | — |
 
-> ⚠️ PENDIENTE: si se reincorpora el buzzer (recomendado, ver sección 6), agregarlo a la tabla.
-
 ### 1.2 Criterios de selección
 
 **Microcontrolador.** El enunciado prohíbe computadores de placa única como Raspberry Pi y pide un servidor web embebido. El **Arduino UNO R4 WiFi** reúne en una sola placa el microcontrolador Renesas RA4M1 (Arm Cortex-M4 a 48 MHz, 256 KB de flash, 32 KB de SRAM y 8 KB de memoria de datos usada como EEPROM) y un módulo ESP32-S3 que actúa como radio Wi-Fi [9], [10]. Además conserva el formato y los niveles de 5 V del UNO R3 usado en el Challenge #1, así que los sensores se reutilizaron sin cambiar el cableado.
@@ -77,8 +75,9 @@ flowchart TB
   D11 --> B1
   D12 --> B2
 ```
+<img src="https://github.com/user-attachments/assets/76a34499-7340-4aa2-b002-ff43fdd9fbe7" width="700" alt="descripción corta"/>
 
-> ⚠️ PENDIENTE: insertar aquí la **imagen del esquemático** hecha en Fritzing, Wokwi, KiCad o Tinkercad (`![Esquemático](URL de la imagen)`). Para subir una imagen a la wiki: arrastrarla al editor de la página. La rúbrica pide esquemáticos de interconexión y el diagrama de arriba no reemplaza un esquemático.
+Figura 1. Esquematico De Interconexión
 
 ## 3. Mapa de pines
 
@@ -135,12 +134,12 @@ En el Challenge #1 la alarma física era doble: LED rojo y buzzer en paralelo en
 
 <img src="https://github.com/user-attachments/assets/1376c7ad-2f8f-4a67-9713-91a8080546b3" width="700" alt="Vista General del cableado por dentro del contenedor"/>
 
-*Figura 1. Vista general del cableado por dentro del contenedor*
+*Figura 2. Vista general del cableado por dentro del contenedor*
 
 - Como se puede observar en la imagen, se puede observar el sistema embebido, los sensores, cableado y una protoboard que son usados para este challenge.
 
 <img src="https://github.com/user-attachments/assets/548fa221-39e3-406b-bb50-f0cddf80ebcd" width="700" alt="Nodo funcional con el tablero"/>
 
-*Figura 2. Captura de pantalla con el nodo funcional y su respectivo tablero desde un celular*
+*Figura 3. Captura de pantalla con el nodo funcional y su respectivo tablero desde un celular*
 
 - En la captura de pantalla, se puede observar su menu, donde se puede acceder a diferentes funciones de la página. La captura muestra el dash principal, donde se pueden ver los resultados que miden los sensores.
