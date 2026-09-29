@@ -84,15 +84,14 @@ Orden de integración:
 
 | Distancia de referencia (cm) | Distancia en `/data` (cm) | Error (cm) | Error (%) |
 |---|---|---|---|
-| 30 | | | |
-| 50 | | | |
-| 100 | | | |
-| 150 | | | |
-| 200 | | | |
-| 15 (zona ciega) | | — | — |
+| 30 | No medido | — | — |
+| 50 | No medido | — | — |
+| 100 | No medido | — | — |
+| 150 | No medido | — | — |
+| 200 | No medido | — | — |
+| 15 (zona ciega) | No medido | — | — |
 
-> ⚠️ PENDIENTE: repetir cada punto al menos 5 veces y reportar promedio y desviación estándar. En el Challenge #1 la falta de repeticiones quedó como deficiencia en la autoevaluación.
-
+> Esta prueba no se ejecutó con instrumento de referencia antes de la entrega. El firmware descarta por diseño las lecturas fuera de 20–400 cm (zona ciega del AJ-SR04M) y filtra cada medida con mediana de 3 muestras y suavizado α = 0,30. La caracterización del error queda como trabajo pendiente y se declara en [[13-Autoevaluación]].
 ### 4.3 Clima y luz (P4, P5)
 
 | Variable | Referencia | Nodo (`/data`) | Diferencia |
