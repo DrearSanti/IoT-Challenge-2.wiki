@@ -68,6 +68,3 @@ Se mantiene el modelo del Challenge #1: **código abierto con servicio**. El dis
 - Depende de que la WLAN de la alcaldía cubra el punto de medición (si no, se usa el AP del nodo, con menor alcance).
 - Cada nodo es independiente; una vista consolidada de varios nodos requiere desarrollo adicional.
 - Requiere capacitación para guardar bien la línea base.
-<!-- ===== FIN PÁGINA ===== -->
-
----

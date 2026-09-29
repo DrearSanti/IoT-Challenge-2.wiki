@@ -27,7 +27,7 @@ Orden de integración:
 | Traza | Monitor serial a 9600 baudios |
 | Clientes del tablero | modelo del celular y del PC, navegador usado |
 | Red | AERIS |
-| Referencia de distancia | ⚠️ PENDIENTE: cinta métrica / regla |
+| Referencia de distancia | Cinta métrica |
 | Referencia de temperatura y humedad | BME |
 | Entorno | laboratorio, casa. |
 
@@ -60,6 +60,8 @@ Orden de integración:
 | P14 Autonomía de la alerta | Apagar el router con el nodo en riesgo alto | El LED rojo y el LCD siguen alertando sin red |
 | P15 Autorización | Desde un equipo de la WLAN, abrir la IP sin usuario/clave y luego con clave incorrecta | El navegador recibe `401` y no ve el tablero ni puede apagar la alarma. Con la clave correcta entra |
 | P16 Punto de acceso protegido | Con el nodo en modo portal, intentar unirse a `AERIS-XXXX` desde un celular | La red pide contraseña WPA2; sin ella no hay acceso |
+
+P15 y P16 corresponden al control de acceso diseñado en [[09-Servidor Web y Tablero de Control]]. La versión entregada no lo implementa, así que estas pruebas no aplican a ella y se reportan como brecha en [[13-Autoevaluación]].
 
 ## 4. Resultados
 
@@ -155,7 +157,7 @@ La latencia entre un cambio físico y su aparición en el tablero, y el tiempo e
 | Variables en tiempo real en el dispositivo | P1 | **Cumple**: T, HR y P coherentes con la referencia (4.3) |
 | Tablero en servidor embebido | P8 | No registrado; sustentado en el diseño |
 | Acceso solo desde la WLAN de la zona | P10 | No registrado; sustentado en el diseño |
-| Acceso solo de dispositivos autorizados | P15, P16 | Depende de aplicar la clave del tablero y del AP ([[09-Servidor Web y Tablero de Control]]) |
+| Acceso solo de dispositivos autorizados | P15, P16 | **Parcial**: la versión entregada solo aísla por red; el AP es abierto y el tablero no pide clave ([[09-Servidor Web y Tablero de Control]]) |
 | Valor actual e histórico reciente | P8, P11 | No registrado; sustentado en el diseño |
 | Notificaciones en el tablero | P6, P7, P8 | No registrado; sustentado en el diseño |
 | Desactivar alarma física desde el tablero | P9 | No registrado; sustentado en el diseño |

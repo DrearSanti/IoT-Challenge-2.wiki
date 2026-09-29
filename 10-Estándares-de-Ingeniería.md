@@ -36,6 +36,3 @@ En este caso se muestran los estándares y normas que se tuvieron en cuenta para
 | IEC 60529 (grado de protección IP) | La carcasa debería resistir polvo y agua a la intemperie |
 | HTTPS / TLS | El tablero y cualquier clave viajan en texto plano dentro de la WLAN |
 | Trazabilidad metrológica de los sensores | Para que los datos tuvieran validez oficial |
-<!-- ===== FIN PÁGINA ===== -->
-
----

@@ -190,7 +190,3 @@ En simulación manual (4 muestras) y automática (cada 4 s).
 | Condiciones semanales | nivel +0,3 cm; HR < 30 %; T > 30 °C; P > 745 hPa y rango < 2 hPa; luz > 700 | Criterio del equipo; presión ajustada a la altitud de la Sabana |
 | Umbral de semana en alto riesgo | 0,6 | Criterio del equipo |
 | Semanas para alerta de largo plazo | 2 | Criterio de persistencia |
-
-<!-- ===== FIN PÁGINA ===== -->
-
----

@@ -75,9 +75,9 @@ flowchart TB
   D11 --> B1
   D12 --> B2
 ```
-<img src="https://github.com/user-attachments/assets/76a34499-7340-4aa2-b002-ff43fdd9fbe7" width="700" alt="descripción corta"/>
+<img src="https://github.com/user-attachments/assets/76a34499-7340-4aa2-b002-ff43fdd9fbe7" width="700" alt="Esquemático de interconexión del nodo AERIS"/>
 
-Figura 1. Esquematico De Interconexión
+*Figura 1. Esquemático de interconexión del nodo AERIS.*
 
 ## 3. Mapa de pines
 
@@ -103,12 +103,12 @@ Los pulsadores usan la resistencia de pull-up interna del microcontrolador y van
 
 | Elemento | Tensión | Observación |
 |---|---|---|
-| UNO R4 WiFi | USB-C a 5 V o conector de alimentación | ⚠️ PENDIENTE: indicar la fuente usada en las pruebas (USB del PC, cargador o batería) |
+| UNO R4 WiFi | 5 V por USB-C | Alimentación del prototipo por USB durante las pruebas |
 | AJ-SR04M | 5 V | Modo de pulso compatible con HC-SR04 (R19 abierto) |
 | TCS230, LCD | 5 V | |
-| BME280 | ⚠️ PENDIENTE: confirmar si el módulo tiene regulador y se alimentó a 5 V o a 3,3 V | |
+| BME280 | 3,3 V | Pin de 3,3 V del UNO R4 WiFi |
 
-> ⚠️ PENDIENTE: medir o estimar el consumo del nodo (mA) con el Wi-Fi activo. Sirve para la sección de escalabilidad y para justificar un panel solar como trabajo futuro.
+El consumo del nodo con el Wi-Fi activo no se midió; es necesario para dimensionar la alimentación solar propuesta como trabajo futuro.
 
 ## 5. Criterios de diseño eléctrico
 
@@ -117,7 +117,7 @@ Los pulsadores usan la resistencia de pull-up interna del microcontrolador y van
 - **Zona ciega del ultrasonido.** Las lecturas por debajo de 20 cm y por encima de 400 cm se descartan. El sensor debe montarse con línea de vista al agua y a más de 20 cm de la superficie.
 - **Sin RTC.** La hora se obtiene por NTP [15] cuando hay salida a internet.
 
-## 6. Recomendación: reincorporar el buzzer
+## 6. Mejora propuesta: reincorporar el buzzer
 
 En el Challenge #1 la alarma física era doble: LED rojo y buzzer en paralelo en D9. En el Challenge #2 solo queda el LED rojo. Reincorporar un **buzzer activo en paralelo con el LED rojo en D9**:
 
@@ -125,7 +125,7 @@ En el Challenge #1 la alarma física era doble: LED rojo y buzzer en paralelo en
 - hace que el botón **Apagar alarma** del tablero (`/alarmoff`) silencie también el buzzer, lo que demuestra mejor el requisito de "desactivar alarmas físicas";
 - mantiene la regla del Challenge #1: el sonido solo aparece en la condición crítica, para evitar la fatiga de alarma.
 
-> ⚠️ PENDIENTE: decidir con el equipo. Si se agrega, actualizar la tabla de inventario, el esquemático y la prueba P9 de [[12-Configuración Experimental y Resultados]].
+En la versión entregada la alarma física es solo el LED rojo; el buzzer queda como mejora para una siguiente versión ([[15-Conclusiones y Trabajo Futuro]]).
 
 ## 7. Construcción física
 

@@ -10,7 +10,7 @@ Esta página documenta el servidor HTTP embebido en el Arduino UNO R4 WiFi, el t
 | Conectado a la WLAN de la Alcaldía | Modo estación con la credencial guardada en EEPROM |
 | Acceso desde navegador en PC o celular | HTML, CSS y JavaScript sin dependencias externas |
 | Acceso restringido a la WLAN de la zona | El nodo solo tiene IP privada dentro de esa WLAN; no hay reenvío de puertos ni servicio en la nube |
-| Acceso restringido a **dispositivos autorizados** | ⚠️ Ver sección 6 |
+| Acceso restringido a **dispositivos autorizados** | **Parcial**: solo la clave de la WLAN (ver sección 6) |
 | Valor actual e histórico reciente | `GET /data` y `GET /history` |
 | Notificaciones | Lista de alertas en el tablero y anillo de riesgo |
 | Desactivar alarmas físicas | Botón **Apagar alarma** → `GET /alarmoff` |
@@ -90,17 +90,26 @@ Los botones **Apagar alarma** / **Activar alarma** están en Alertas y en Dispos
 
 ## 6. Restricción de acceso
 
-### 6.1 Primera barrera: la red
+### 6.1 Lo que está implementado: la red
 
 - El servidor solo existe dentro de la WLAN a la que se une el nodo, o dentro de su propio AP. No tiene IP pública, no usa reenvío de puertos y no publica datos en la nube.
 - Entrar a la WLAN de la zona exige su clave WPA2 (IEEE 802.11 [13]).
-- Punto de acceso `AERIS-XXXX`: protegido con WPA2 mediante `WiFi.beginAP(apNombre, clave)`.
 
-### 6.2 Segunda barrera: dispositivos autorizados
+### 6.2 Brecha frente al enunciado: dispositivos autorizados
 
-Además de estar en la red, el navegador debe presentar usuario y clave (HTTP Basic, RFC 7617 [28]). `despacharHttp` busca la cabecera `Authorization` en la petición; si no coincide, responde `401 Unauthorized` con `WWW-Authenticate: Basic realm="AERIS"` y no entrega ni el tablero ni los mandos (`/alarmoff`, `/savebase`, `/wifi`…). El navegador pide la clave una vez y la reenvía en cada consulta del tablero.
+En la versión entregada no hay una segunda barrera:
 
-**Limitaciones:** sin HTTPS la credencial viaja codificada en Base64, no cifrada, dentro de la WLAN; y el servidor responde CORS con `Access-Control-Allow-Origin: *`. Ambos quedan como trabajo futuro.
+- El punto de acceso de respaldo `AERIS-XXXX` se crea con `WiFi.beginAP(apNombre)`, **sin contraseña**. Además, el nodo lo abre de forma automática si la WLAN se cae unos 2 minutos (8 fallos × 15 s).
+- El tablero **no pide usuario ni clave**: cualquier equipo dentro de la WLAN, o conectado al AP, puede abrirlo y usar sus mandos, incluido «Apagar alarma».
+
+Por eso el requisito de acceso "exclusivamente a dispositivos autorizados" queda **parcial**: se cumple el aislamiento respecto a redes externas, pero no la autorización por dispositivo.
+
+### 6.3 Solución diseñada (no implementada en la versión entregada)
+
+1. **AP protegido:** `WiFi.beginAP(apNombre, clave)` con WPA2 (mínimo 8 caracteres).
+2. **Usuario y clave en el tablero (HTTP Basic, RFC 7617 [28]):** el servidor ya guarda la cabecera completa de cada petición (hasta 1200 caracteres), así que `despacharHttp` puede buscar la cabecera `Authorization`; si no coincide, responde `401 Unauthorized` con `WWW-Authenticate: Basic realm="AERIS"` y no entrega ni el tablero ni los mandos. El navegador pide la clave una vez y la reenvía en cada consulta del tablero, sin cambiar `dashboard.html`.
+
+**Limitaciones de esa solución:** sin HTTPS la credencial viaja codificada en Base64, no cifrada, dentro de la WLAN; y el servidor responde CORS con `Access-Control-Allow-Origin: *`. Ambos quedan como trabajo futuro.
 
 ## 7. Visor del PC (auxiliar)
 

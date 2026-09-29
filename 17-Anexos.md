@@ -99,3 +99,4 @@ Las actas de las reuniones del equipo (17, 24 y 28 de septiembre de 2026) están
 ## 5. Material complementario
 
 - Wiki del Challenge #1: https://github.com/DrearSanti/IoT-Challenge-1/wiki
+- Archivo `.zip` con los archivos adicionales, entregado en Teams

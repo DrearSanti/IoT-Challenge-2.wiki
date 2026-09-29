@@ -12,7 +12,7 @@ Presentamos las decisiones técnicas de cada restricción que se agrupan en seis
 | La medición debe ejecutarse desde una ISR o un hilo distinto al principal | Enunciado | ISR de reloj (`FspTimer` a 1 kHz), de eco (D3), de luz (D6) y de pulsadores. No hay hilos: Wi-Fi, I2C, LCD y EEPROM se atienden en tareas cooperativas fuera de la ISR |
 | Alarma física y variables en tiempo real en el dispositivo | Enunciado | LEDs en D7, D8 y D9 (el rojo es la alarma) y LCD 16x2 por I2C |
 | Tablero en un servidor web embebido en la WLAN de la zona | Enunciado | `WiFiServer` en el puerto 80; la página va en la flash del microcontrolador |
-| Acceso restringido a dispositivos autorizados y conectados a la WLAN | Enunciado | Solo quien está en la WLAN alcanza la IP del nodo. |
+| Acceso restringido a dispositivos autorizados y conectados a la WLAN | Enunciado | Solo quien está en la WLAN alcanza la IP del nodo. La autorización por dispositivo queda parcial (ver [[09-Servidor Web y Tablero de Control]]) |
 | No usar MQTT | Enunciado | HTTP directo entre el navegador y el nodo |
 | Desactivar alarmas físicas desde el tablero | Enunciado | `GET /alarmoff` y `GET /alarmon` |
 | La radio y el I2C no pueden usarse desde una ISR | Arquitectura del RA4M1 y de las librerías | La ISR solo anota eventos; el trabajo pesado va en tareas |
@@ -73,6 +73,3 @@ Esto es consecuencia directa de las restricciones propuestas (servidor embebido,
 | Espacio | Exposición diferente para cada sensor | Ubicación cuidadosa de cada transductor |
 | Escalabilidad | Un nodo, un punto | Varios nodos independientes |
 | Tiempo | Fenómeno lento, reto corto | Validación de largo plazo por simulación |
-<!-- ===== FIN PÁGINA ===== -->
-
----

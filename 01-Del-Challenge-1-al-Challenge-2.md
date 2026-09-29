@@ -47,7 +47,7 @@ La restricción central del Challenge #1 fue **no usar redes de comunicación**.
 | Histórico de 4 promedios → **4 semanas + anillo de 160 registros** | El tablero necesita un histórico reciente con registros individuales |
 | Sin hora absoluta → **hora por NTP** si hay salida a internet | Las filas del histórico llevan marca de tiempo. Si no hay NTP, se marcan con el tiempo desde el encendido |
 | Solo alerta local → **alerta local + tablero** | La alerta local sigue funcionando aunque no haya ningún navegador conectado: la conectividad es una capa adicional, no una dependencia |
-| Buzzer → **LED rojo como alarma física** | ⚠️ Ver la recomendación de [[05-Diseño de Hardware]]: reincorporar el buzzer en paralelo con D9 |
+| Buzzer → **LED rojo como alarma física** | Se simplificó la alarma física al LED rojo. Reincorporar el buzzer en paralelo con D9 queda como mejora ([[05-Diseño de Hardware]]) |
 
 ## 5. Lecciones del Challenge #1 aplicadas
 

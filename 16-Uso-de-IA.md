@@ -26,6 +26,7 @@ La instrucción pedía una subcarpeta dentro de `local/` con una wiki detallada,
 
 - **Contraste con el código.** Las interrupciones nombradas (`isrReloj`, `isrEcho`, `isrLuz`, `isrBtn1`, `isrBtn2`), las rutas de `despacharHttp` (`/data`, `/history`, `/measure`, `/savebase`, `/alarmoff`, `/alarmon`), los pesos 0,4 / 0,2 / 0,2 / 0,2, el atajo de 0,8 cm, los umbrales de VPD de 1,2 y 2,5 kPa y los pines D2–D9, D11–D13 se verificaron contra el `.ino` y `dashboard.html`.
 - **Contraste con el enunciado.** Cada requisito del enunciado se cruzó con una prueba en [[12-Configuración Experimental y Resultados]].
+- **Verificación de referencias.** Los datos bibliográficos y los DOI de las referencias [5], [7] y [25]–[27] se comprobaron en Crossref y en las páginas de los editores.
 - **Contraste con hojas de datos.** Las características del UNO R4 WiFi, el BME280 y el TCS230 se revisaron en sus hojas de datos [9]–[12].
 - **Sin datos inventados.** Ninguna herramienta generó resultados de medición. Las tablas de resultados se llenaron con la corrida del equipo.
 - **Revisión humana.** Cada integrante revisó y editó las páginas a su cargo antes de publicarlas.
