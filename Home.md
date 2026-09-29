@@ -105,7 +105,7 @@ https://youtu.be/ieqwXuYQhME
 
 Las actas de las reuniones del equipo (17, 24 y 28 de septiembre de 2026) están en el repositorio, en la carpeta `docs/`:
 
-- 📄 [Actas de reunión del Challenge #2 (PDF)](https://github.com/DrearSanti/IoT-Challenge-2/blob/main/docs/Actas_Reuniones_Challenge2.pdf)
+- [Actas de reunión del Challenge #2 (PDF)](https://github.com/DrearSanti/IoT-Challenge-2/blob/main/docs/Actas_Reuniones_Challenge2.pdf)
 
 ## Nota
 
