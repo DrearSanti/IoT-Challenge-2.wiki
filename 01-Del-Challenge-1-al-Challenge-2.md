@@ -67,4 +67,3 @@ La restricción central del Challenge #1 fue **no usar redes de comunicación**.
 | Calibración metrológica contra instrumentos de referencia | **Pendiente** |
 | Piranómetro calibrado | **Pendiente**: la luz sigue siendo un índice (lux aproximados) |
 | Autonomía energética con panel solar | **Pendiente** |
-| Carcasa impresa en 3D y protección ambiental | ⚠️ PENDIENTE: indicar qué carcasa se usó en el Challenge #2 |
