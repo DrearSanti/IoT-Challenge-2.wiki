@@ -1,5 +1,3 @@
-# 07 - Diagramas UML
-
 Diagramas del sistema según UML 2.5.1 [20], dibujados con Mermaid. El sketch es procedural, así que las "clases" representan los módulos lógicos del `.ino`: agrupan su estado y sus funciones reales. Las únicas clases de C++ son las de las librerías (`WiFiServer`, `FspTimer`, `Adafruit_BME280`, `LiquidCrystal_I2C`).
 
 ---
