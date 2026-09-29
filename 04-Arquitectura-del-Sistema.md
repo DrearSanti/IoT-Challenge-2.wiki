@@ -1,6 +1,4 @@
-# 04 - Arquitectura del Sistema
-
-Esta página describe cómo está organizado el prototipo: sus bloques de hardware y software, cómo fluye la información y qué criterios justifican esa organización.
+En esta sección vamos a describir cómo está organizado el prototipo, sus bloques de hardware y software, cómo fluye la información y qué criterios justifican esa organización.
 
 ---
 
