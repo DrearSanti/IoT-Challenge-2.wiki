@@ -78,7 +78,6 @@ El detalle está en [[04-Arquitectura del Sistema]].
 | [[16-Uso de IA]] | Declaración del uso de herramientas de IA |
 | [[17-Anexos]] | Código fuente, rutas, memoria, roles del equipo y video |
 | [[18-Referencias]] | Referencias en formato IEEE |
-| [[19-Actas de Reunión]] | Actas de reunión y evaluación del equipo |
 
 ## Código fuente
 
