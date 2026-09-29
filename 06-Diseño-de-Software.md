@@ -28,8 +28,6 @@ Esta página documenta la organización del firmware `MonitorHidrico_LOCAL`, los
 
 El sketch no incluye `WiFiSSLClient.h`: no hay conexión cifrada ni envío a la nube.
 
-> ⚠️ PENDIENTE: agregar la versión de cada librería y del core UNO R4 (Arduino IDE → Gestor de librerías / Gestor de placas).
-
 ## 2. Organización modular
 
 El sketch es procedural. Los módulos agrupan el estado y las funciones reales del `.ino`.
@@ -84,9 +82,7 @@ Tres muestras separadas 70 ms, descarte fuera de 20–400 cm, mediana, rechazo d
 
 ### 4.6 Credenciales fuera del código
 
-El SSID y la clave de la WLAN se guardan al final de la EEPROM con número mágico, versión y CRC. Si no hay credencial válida o la conexión falla, el nodo abre su propio punto de acceso `AERIS-XXXX`.
-
-> ⚠️ PENDIENTE: si se aplica el arreglo `WiFi.beginAP(apNombre, "clave")`, escribir aquí que el AP queda protegido con WPA2. Si no se aplica, declarar que el AP es una red abierta.
+El SSID y la clave de la WLAN se guardan al final de la EEPROM con número mágico, versión y CRC. Si no hay credencial válida o la conexión falla, el nodo abre su propio punto de acceso AERIS. La AP es una red abierta
 
 ## 5. Temporización
 
@@ -126,15 +122,9 @@ El SSID y la clave de la WLAN se guardan al final de la EEPROM con número mági
 5. `iniciarWiFi`: estación si hay SSID guardado; si no, portal `AERIS-XXXX`.
 6. Si hay internet, pedir la hora por NTP.
 
-## 8. Consumo de recursos
-
-> ⚠️ PENDIENTE: pegar lo que reporta el Arduino IDE al compilar ("El sketch usa X bytes (Y%) del espacio de almacenamiento… Las variables globales usan Z bytes…"). En el Challenge #1 esta sección fue importante porque la SRAM se agotó.
-
-## 9. Documentación del código
+## 8. Documentación del código
 
 El código está en el repositorio: https://github.com/DrearSanti/IoT-Challenge-2/tree/main/firmware/MonitorHidrico_LOCAL
 
 - `MonitorHidrico_LOCAL.ino` (2225 líneas, 105 funciones) empieza con un encabezado que resume la medición por interrupciones, la concurrencia en el RA4M1 y la gestión del Wi-Fi.
 - La documentación técnica ampliada de la versión local (rutas, JSON, máquina de Wi-Fi, EEPROM, fórmulas) está en `docs/DOCUMENTACION_VERSION_LOCAL.md` del repositorio.
-
-> ⚠️ PENDIENTE: agregar un comentario corto sobre cada función del `.ino` antes de subirlo. Hoy solo tiene el encabezado.
