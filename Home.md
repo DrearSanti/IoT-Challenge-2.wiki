@@ -98,9 +98,9 @@ El firmware del nodo y el tablero embebido están en https://github.com/DrearSan
 
 Los roles, actividades y contribuciones de cada integrante están en [[17-Anexos]].
 
-## Video demostrativo
+## Link del Video demostrativo
 
-> ⚠️ PENDIENTE: enlace del video (máximo 5 minutos, los tres integrantes con cámara encendida, mostrando la etapa de validación).
+https://youtu.be/ieqwXuYQhME
 
 ## Nota
 
