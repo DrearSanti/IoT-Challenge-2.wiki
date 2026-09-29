@@ -130,8 +130,17 @@ En el Challenge #1 la alarma física era doble: LED rojo y buzzer en paralelo en
 
 ## 7. Construcción física
 
-> ⚠️ PENDIENTE: describir y fotografiar el montaje del Challenge #2:
-> - ¿Se reutilizó la carcasa del Challenge #1 o es un montaje nuevo en protoboard?
-> - Dónde queda el ultrasonido respecto al recipiente de agua y a qué altura.
-> - Dónde quedan el LCD, los LEDs y los pulsadores.
-> - 2 o 3 fotos: vista general, cableado y el nodo funcionando con el tablero abierto en un celular.
+> - Reutilizamos la misma carcasa y el mismo contenedor que se mostró en el challenge #1
+> - Los LCD y Pulsadores se mantienen en el mismo lugar de lo que se presentó en el challenge #1
+
+<img src="https://github.com/user-attachments/assets/1376c7ad-2f8f-4a67-9713-91a8080546b3" width="700" alt="Vista General del cableado por dentro del contenedor"/>
+
+*Figura 1. Vista general del cableado por dentro del contenedor*
+
+- Como se puede observar en la imagen, se puede observar el sistema embebido, los sensores, cableado y una protoboard que son usados para este challenge.
+
+<img src="https://github.com/user-attachments/assets/548fa221-39e3-406b-bb50-f0cddf80ebcd" width="700" alt="Nodo funcional con el tablero"/>
+
+*Figura 2. Captura de pantalla con el nodo funcional y su respectivo tablero desde un celular*
+
+- En la captura de pantalla, se puede observar su menu, donde se puede acceder a diferentes funciones de la página. La captura muestra el dash principal, donde se pueden ver los resultados que miden los sensores.
